@@ -1,0 +1,13 @@
+# Dagbani AI - Frontend (Vite dev server for docker-compose)
+FROM node:20-alpine
+
+WORKDIR /app
+
+COPY package.json package-lock.json* ./
+RUN npm install
+
+COPY . .
+# Proxy target is set via env in docker-compose (backend:8000)
+EXPOSE 5173
+
+CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0"]

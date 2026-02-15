@@ -1,0 +1,44 @@
+# Git and IDE
+.git
+.gitignore
+.cursor
+.vscode
+.idea
+*.swp
+*.swo
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.venv
+venv
+env
+*.egg-info
+.pytest_cache
+.coverage
+htmlcov
+
+# Node
+node_modules
+npm-debug.log
+dist
+*.local
+
+# Env and secrets (use compose env or mounts)
+.env
+.env.*
+
+# Database and uploads (use volumes in Docker)
+*.db
+*.sqlite
+uploads/
+training_data/
+models/
+
+# Docs and misc
+README.md
+QUICKSTART.md
+*.md
+.DS_Store
