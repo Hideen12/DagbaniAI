@@ -6,6 +6,8 @@ import os
 import whisper
 from app.core.config import settings
 import torch
+import whisper
+
 
 # TTS is optional (requires Python <=3.12)
 try:
